@@ -1,40 +1,236 @@
+
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f5f0e7"><title>SOVA CAFE — Modern Café</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5f0e7">
+<title>SOVA CAFE — Modern Café</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="styles.css">
+
 </head>
 <body>
+
 <header class="header">
- <a class="logo" href="#home"><span class="logo-icon">s</span><span><b>SOVA</b><small>CAFE · LOUNGE</small></span></a>
- <nav><a href="#home">الرئيسية</a><a href="#menu">المنيو</a><a href="#story">حكايتنا</a></nav>
- <div class="header-actions"><button id="cartOpen" class="cart-button">السلة <span id="cartCount">0</span></button><button id="adminOpen" class="admin-entry">الإدارة</button></div>
+ <a class="logo" href="#home">
+  <span class="logo-icon">s</span>
+  <span><b>SOVA</b><small>CAFE · LOUNGE</small></span>
+ </a>
+ <nav>
+  <a href="#home">الرئيسية</a>
+  <a href="#menu">المنيو</a>
+  <a href="#story">حكايتنا</a>
+ </nav>
+ <div class="header-actions">
+  <button id="cartOpen" class="cart-button">السلة <span id="cartCount">0</span></button>
+  <button id="adminOpen" class="admin-entry">الإدارة</button>
+ </div>
 </header>
+
 <main>
+
 <section class="hero" id="home">
- <div class="hero-copy"><div class="kicker"><i></i> A BETTER KIND OF BREAK</div><h1>خد وقتك.<br><em>واستمتع بلحظتك.</em></h1><p>قهوة معمولة بحب، ومذاق يخلي يومك ألطف.</p><a class="primary-button" href="#menu">اكتشف المنيو <span>↙</span></a><div class="hero-note">YOUR DAILY DOSE OF GOOD MOOD.</div></div>
- <div class="hero-visual"><div class="hero-photo"></div><div class="photo-label"><span>01 / SOVA MOMENT</span><b>Made for your mood.</b></div><div class="round-stamp">GOOD<br>MOOD<br>ONLY</div></div>
+ <div class="hero-copy">
+  <div class="kicker"><i></i> A BETTER KIND OF BREAK</div>
+  <h1>خد وقتك.<br><em>واستمتع بلحظتك.</em></h1>
+  <p>قهوة معمولة بحب، ومذاق يخلي يومك ألطف.</p>
+  <a class="primary-button" href="#menu">اكتشف المنيو <span>↙</span></a>
+  <div class="hero-note">YOUR DAILY DOSE OF GOOD MOOD.</div>
+ </div>
+ <div class="hero-visual">
+  <div class="hero-photo"></div>
+  <div class="photo-label">
+   <span>01 / SOVA MOMENT</span>
+   <b>Made for your mood.</b>
+  </div>
+  <div class="round-stamp">GOOD<br>MOOD<br>ONLY</div>
+ </div>
  <div class="hero-side">MINYET EL NASR · EGYPT</div>
 </section>
-<section class="ticker"><span>GOOD COFFEE · GOOD COMPANY · GOOD MOMENTS · </span><span>GOOD COFFEE · GOOD COMPANY · GOOD MOMENTS · </span></section>
-<section class="menu-section" id="menu"><div class="section-top"><div><div class="kicker">FIND YOUR FAVORITE</div><h2>اختار <em>مزاجك</em></h2></div><p>من أول رشفة، هتلاقي حاجة على مزاجك.</p></div>
- <div class="categories" id="categories"></div><div id="productGrid" class="product-grid"><div class="loading">بنجهزلك المنيو...</div></div>
+
+<section class="ticker">
+ <span>GOOD COFFEE · GOOD COMPANY · GOOD MOMENTS · </span>
+ <span>GOOD COFFEE · GOOD COMPANY · GOOD MOMENTS · </span>
 </section>
-<section class="story" id="story"><div class="story-image"></div><div class="story-copy"><div class="kicker">THE SOVA FEELING</div><h2>مش مجرد<br><em>فنجان قهوة.</em></h2><p>مكانك اللي بترجعله عشان تهدى، تقابل أصحابك، أو تدّي لنفسك استراحة تستاهلها.</p><div class="story-location">منية النصر — بعد كوبري المركز على اليمين</div></div></section>
+
+<section class="menu-section" id="menu">
+ <div class="section-top">
+  <div>
+   <div class="kicker">FIND YOUR FAVORITE</div>
+   <h2>اختار <em>مزاجك</em></h2>
+  </div>
+  <p>من أول رشفة، هتلاقي حاجة على مزاجك.</p>
+ </div>
+ <div class="categories" id="categories"></div>
+ <div id="productGrid" class="product-grid">
+  <div class="loading">بنجهزلك المنيو...</div>
+ </div>
+</section>
+
+<section class="story" id="story">
+ <div class="story-image"></div>
+ <div class="story-copy">
+  <div class="kicker">THE SOVA FEELING</div>
+  <h2>مش مجرد<br><em>فنجان قهوة.</em></h2>
+  <p>مكانك اللي بترجعله عشان تهدى، تقابل أصحابك، أو تدّي لنفسك استراحة تستاهلها.</p>
+  <div class="story-location">منية النصر — بعد كوبري المركز على اليمين</div>
+ </div>
+</section>
+
 </main>
-<footer><a class="logo" href="#home"><span class="logo-icon">s</span><span><b>SOVA</b><small>CAFE · LOUNGE</small></span></a><span>YOUR DAILY DOSE OF GOOD MOOD.</span><span>© SOVA CAFE</span></footer>
 
-<div class="overlay" id="cartOverlay"></div><aside class="cart-panel" id="cartPanel"><div class="panel-head"><div><small>YOUR ORDER</small><h2>سلة الطلبات</h2></div><button class="close" id="cartClose">×</button></div><div id="cartItems" class="cart-items"></div><div class="total"><span>الإجمالي</span><b id="cartTotal">0 ج.م</b></div>
-<form id="checkoutForm" class="checkout"><label>نوع الطلب<select id="orderType"><option value="دليفري">دليفري</option><option value="داخل الكافيه">داخل الكافيه</option></select></label><label>الاسم<input id="customerName" required placeholder="اسمك"></label><label>رقم الموبايل<input id="customerPhone" required inputmode="tel" placeholder="رقم الموبايل"></label><label>العنوان أو رقم الترابيزة<input id="customerAddress" placeholder="العنوان / رقم الترابيزة"></label><label>ملاحظات<textarea id="customerNotes" placeholder="أي تفاصيل إضافية"></textarea></label><button class="primary-button wide">تأكيد الطلب <span>←</span></button><p id="checkoutMessage" class="message"></p></form></aside>
+<footer>
+ <a class="logo" href="#home">
+  <span class="logo-icon">s</span>
+  <span><b>SOVA</b><small>CAFE · LOUNGE</small></span>
+ </a>
+ <span>YOUR DAILY DOSE OF GOOD MOOD.</span>
+ <span>© SOVA CAFE</span>
+</footer>
 
-<div class="modal-overlay" id="adminOverlay"><section class="admin-modal"><button class="close modal-x" id="adminClose">×</button>
-<div id="loginView"><div class="kicker">SOVA MANAGEMENT</div><h2>دخول <em>الإدارة</em></h2><p class="subtle">الدخول بحساب الإدارة المسجل في قاعدة البيانات.</p><form id="loginForm" class="admin-form"><label>البريد الإلكتروني<input id="adminEmail" type="email" required placeholder="admin@example.com"></label><label>كلمة المرور<input id="adminPassword" type="password" required placeholder="كلمة المرور"></label><button class="primary-button wide">تسجيل الدخول</button><p id="loginMessage" class="message"></p></form></div>
-<div id="adminView" hidden><div class="admin-heading"><div><div class="kicker">CONTROL ROOM</div><h2>إدارة <em>المنيو</em></h2></div><button id="logout" class="soft-button">خروج</button></div>
-<form id="productForm" class="admin-form"><input type="hidden" id="productId"><div class="form-grid"><label>اسم المنتج<input id="productName" required></label><label>القسم<select id="productCategory"><option>مشروبات ساخنة</option><option>مشروبات باردة</option><option>عصائر فريش</option><option>حلويات</option><option>شيشة</option></select></label><label>السعر<input id="productPrice" type="number" min="1" required></label><label>رابط الصورة<input id="productImage" type="url" placeholder="https://..."></label></div><div class="form-actions"><button class="primary-button">حفظ المنتج</button><button type="button" id="cancelEdit" class="soft-button">إلغاء</button></div><p id="productMessage" class="message"></p></form>
-<div class="admin-list-heading"><b>المنتجات</b><span id="productCount"></span></div><div id="adminProducts" class="admin-products"></div>
-</div></section></div>
-<script type="module" src="app.js"></script>
-</body></html>
+<div class="overlay" id="cartOverlay"></div>
+
+<aside class="cart-panel" id="cartPanel">
+ <div class="panel-head">
+  <div><small>YOUR ORDER</small><h2>سلة الطلبات</h2></div>
+  <button class="close" id="cartClose">×</button>
+ </div>
+
+ <div id="cartItems" class="cart-items"></div>
+
+ <div class="total">
+  <span>الإجمالي</span>
+  <b id="cartTotal">0 ج.م</b>
+ </div>
+
+ <form id="checkoutForm" class="checkout">
+  <label>
+   نوع الطلب
+   <select id="orderType">
+    <option value="دليفري">دليفري</option>
+    <option value="داخل الكافيه">داخل الكافيه</option>
+   </select>
+  </label>
+
+  <label>
+   الاسم
+   <input id="customerName" name="customer" type="text" required placeholder="اسمك">
+  </label>
+
+  <label>
+   رقم الموبايل
+   <input id="customerPhone" name="phone" type="tel" required inputmode="tel" placeholder="رقم الموبايل">
+  </label>
+
+  <label>
+   العنوان أو رقم الترابيزة
+   <input id="customerAddress" name="address" type="text" placeholder="العنوان / رقم الترابيزة">
+  </label>
+
+  <label>
+   ملاحظات
+   <textarea id="customerNotes" name="notes" placeholder="أي تفاصيل إضافية"></textarea>
+  </label>
+
+  <button type="submit" class="primary-button wide">
+   تأكيد الطلب <span>←</span>
+  </button>
+
+  <p id="checkoutMessage" class="message"></p>
+ </form>
+</aside>
+
+<div class="modal-overlay" id="adminOverlay">
+ <section class="admin-modal">
+  <button class="close modal-x" id="adminClose">×</button>
+
+  <div id="loginView">
+   <div class="kicker">SOVA MANAGEMENT</div>
+   <h2>دخول <em>الإدارة</em></h2>
+   <p class="subtle">الدخول بحساب الإدارة المسجل في قاعدة البيانات.</p>
+
+   <form id="loginForm" class="admin-form">
+    <label>
+     البريد الإلكتروني
+     <input id="adminEmail" type="email" required placeholder="admin@example.com">
+    </label>
+
+    <label>
+     كلمة المرور
+     <input id="adminPassword" type="password" required placeholder="كلمة المرور">
+    </label>
+
+    <button type="submit" class="primary-button wide">تسجيل الدخول</button>
+    <p id="loginMessage" class="message"></p>
+   </form>
+  </div>
+
+  <div id="adminView" hidden>
+   <div class="admin-heading">
+    <div>
+     <div class="kicker">CONTROL ROOM</div>
+     <h2>إدارة <em>المنيو</em></h2>
+    </div>
+    <button id="logout" class="soft-button">خروج</button>
+   </div>
+
+   <form id="productForm" class="admin-form">
+    <input type="hidden" id="productId">
+
+    <div class="form-grid">
+     <label>
+      اسم المنتج
+      <input id="productName" required>
+     </label>
+
+     <label>
+      القسم
+      <select id="productCategory">
+       <option>مشروبات ساخنة</option>
+       <option>مشروبات باردة</option>
+       <option>عصائر فريش</option>
+       <option>حلويات</option>
+       <option>شيشة</option>
+      </select>
+     </label>
+
+     <label>
+      السعر
+      <input id="productPrice" type="number" min="1" required>
+     </label>
+
+     <label>
+      رابط الصورة
+      <input id="productImage" type="url" placeholder="https://...">
+     </label>
+    </div>
+
+    <div class="form-actions">
+     <button type="submit" class="primary-button">حفظ المنتج</button>
+     <button type="button" id="cancelEdit" class="soft-button">إلغاء</button>
+    </div>
+
+    <p id="productMessage" class="message"></p>
+   </form>
+
+   <div class="admin-list-heading">
+    <b>المنتجات</b>
+    <span id="productCount"></span>
+   </div>
+
+   <div id="adminProducts" class="admin-products"></div>
+  </div>
+
+ </section>
+</div>
+
+<!-- تحديث إصدار app.js لمنع تحميل النسخة القديمة -->
+<script type="module" src="app.js?v=sova-order-fix-20261221"></script>
+
+</body>
+</html>
