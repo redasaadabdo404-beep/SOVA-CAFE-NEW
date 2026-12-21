@@ -249,32 +249,22 @@ $("checkoutForm").addEventListener("submit",async e=>{
 
  const order = {
   order_number: `SOVA-${Date.now()}`,
-
-  // الإصلاح الأساسي: إرسال اسم العميل في العمود الإجباري
   customer: customerName,
-
+  phone: customerPhone,
   order_type: type,
-
   method: type==="دليفري" ? "دليفري" : "داخل الكافيه",
-
-  table_number: type==="داخل الكافيه"
-   ? customerAddress
-   : null,
-
+  table_number: type==="داخل الكافيه" ? customerAddress : null,
   notes:
    `الهاتف: ${customerPhone} | ` +
    `العنوان: ${customerAddress} | ` +
    `${customerNotes}`,
-
   items: cart.map(({id,name,price,qty})=>({
    id,
    name,
    price,
    qty
   })),
-
   total: cart.reduce((n,p)=>n+p.price*p.qty,0),
-
   status: "جديد"
  };
 
